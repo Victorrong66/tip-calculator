@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Tip Calculator</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <div class="container">
+            <h1>Tip Calculator</h1>
+
+            <div class="input-group">
+                <label for="billAmount">Bill Amount</label>
+                <input type="number" id="billAmount" placeholder="e.g 50.00" min="0" />
+            </div>
+
+            <div class="input-group">
+                <label for="tipPercent">Tip Percentage (%)</label>
+                <input type="number" id="tipPercent" placeholder="e.g. 18" min="0" max="100" />
+            </div>
+
+            <div class="input-group">
+                <label for="numPeople">Number of People</label>
+                <input type="number" id="numPeople" placeHolder="e.g. 4" min="1" />
+            </div>
+
+            <button id="calculateBtn">Calculate</button>
+
+            <div class="results" id="results">
+                <div class="result-box">
+                    <p class="result-label">Tip Amount</p>
+                    <p class="result-value" id="tipAmount">$0.00</p>
+            </div>
+            <div class="result-box">
+                <p class="result-label">Total Per Person</p>
+                <p class="result-value" id="totalPerPerson">$0.00</p>
+            </div>
+            <div class="result-box">
+                <p class="result-label">Total Bill</p>
+                <p class="result-value" id="totalBill">$0.00</p>
+            </div>
+
+            <p id="message"></p>
+            <button id="resetBtn">Reset</button>
+        </div>
+
+        <script src="script.js"></script>
+    </body>
+</html>
